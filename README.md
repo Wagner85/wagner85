@@ -1,39 +1,40 @@
-# Olá, eu sou o Wagner Oliveira 👋
+# Wagner Oliveira
 
-### Head of Technology | Specialist in Cloud & Platform Engineering | AI Orchestration
+### Tech Lead | Engineering Leadership | Generative AI & Agentic Orchestration
 
-Estrategista de tecnologia com mais de **15 anos de experiência** na liderança de operações críticas de alta escala. Com passagens por gigantes como **Citibank, CAIXA, Stone e Dock**, minha missão é traduzir arquiteturas complexas em vantagem competitiva e ROI real.
-
----
-
-## 🚀 No que estou focado agora
-Hoje, atuo na interseção entre **Engineering Leadership e IA Generativa**, orquestrando squads de agentes de IA para maximizar a produtividade enterprise através de:
-- **Agentic Workflows:** Implementação de arquiteturas de LLM Ops.
-- **FinOps em Escala:** Otimização de custos de Cloud e economia de tokens.
-- **Resiliência e GRC:** Auditorias automatizadas de IA (DAST/CSPM) e governança.
+Estrategista de tecnologia com mais de **15 anos de experiência** na liderança de operações críticas de alta escala. Com passagens estratégicas por grandes instituições, foco na interseção entre Liderança de Engenharia e IA Generativa, orquestrando squads de agentes de IA para maximizar a produtividade enterprise.
 
 ---
 
-## 🛠️ Stack & Experiência
-- **Cloud & Infra:** AWS (Certified Solution Architect), Cloud Native, SRE, DevOps, CI/CD.
-- **Gestão:** Gestão de P&L (orçamentos até R$ 6.6M), Liderança de times multidisciplinares (40+ pessoas), Gestão por OKRs.
-- **Escalabilidade:** Sistemas processando R$ 250M/ano com 99.9% de uptime.
+## 💼 Experiência em Escala
+Tive a oportunidade de liderar e transformar arquiteturas em:
+- [Citibank](https://www.citibank.com.br)
+- [CAIXA](https://www.caixa.gov.br)
+- [Stone](https://www.stone.com.br)
+- [Dock](https://dock.tech)
+
+**Principais Impactos:**
+- 💰 Gestão de orçamentos de até **R$ 6.6M** (OPEX/CAPEX).
+- ⚙️ Estruturas processando mais de **R$ 250M/ano** em transações financeiras.
+- 🚀 Redução de **40% em tickets de suporte** através de automação e otimização.
+- 📉 Mitigação de downtime crítico com redução de **20% no MTTR**.
 
 ---
 
-## 📊 Estatísticas do GitHub
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Wagner85&show_icons=true&theme=tokyonight" alt="Wagner85's GitHub stats" />
-</p>
+## 🛠️ Especialidades & Tech Stack
+- **AI & Orquestração:** LLM Ops, Agentic Workflows, AI Operations.
+- **Cloud & Resiliência:** AWS (Solution Architect), SRE, DevOps, High-Scale Resilience.
+- **FinOps:** Governança de custos, Otimização de nuvem, FinOps em larga escala.
+- **Liderança:** Gestão de times multidisciplinares, Gestão por OKRs, Mentoria Técnica.
+- **Segurança:** ISO 27002, GRC, Auditorias automatizadas de IA (DAST).
 
 ---
 
-## 📫 Vamos nos conectar?
-- **LinkedIn:** [oliveirawagner](https://www.linkedin.com/in/oliveirawagner)
-- **Instagram:** [@wagner_noego](https://www.instagram.com/wagner_noego/)
-- **Site Pessoal:** [wagner.aimentory.com.br](https://wagner.aimentory.com.br)
-
+## 🌐 Conecte-se comigo
+- [LinkedIn](https://www.linkedin.com/in/oliveirawagner)
+- [Instagram](https://www.instagram.com/wagner_noego/)
+- [Portal Pessoal](https://wagner.aimentory.com.br)
 
 ---
 
-*"Conectando inovação em IA com a governança necessária para o mundo corporativo."*
+*"Conectando inovação tecnológica com a governança e resiliência necessárias para o ecossistema corporativo."*
