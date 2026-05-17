@@ -32,7 +32,7 @@ Hoje, atuo na interseção entre **Engineering Leadership e IA Generativa**, orq
 - **LinkedIn:** [oliveirawagner](https://www.linkedin.com/in/oliveirawagner)
 - **Instagram:** [@wagner_noego](https://www.instagram.com/wagner_noego/)
 - **Site Pessoal:** [wagner.aimentory.com.br](https://wagner.aimentory.com.br)
-- **Email:** oliveira.wagner@outlook.com
+
 
 ---
 
