@@ -1,6 +1,6 @@
 # Wagner Oliveira
 
-### Tech Lead | Engineering Leadership | Generative AI & Agentic Orchestration
+### | IT Manager | Mentor de Carreira | Tech Estratégia | Engineering Leadership | Generative AI & Agentic Orchestration 
 
 Estrategista de tecnologia com mais de **15 anos de experiência** na liderança de operações críticas de alta escala. Com passagens estratégicas por grandes instituições, foco na interseção entre Liderança de Engenharia e IA Generativa, orquestrando squads de agentes de IA para maximizar a produtividade enterprise.
 
@@ -32,8 +32,9 @@ Tive a oportunidade de liderar e transformar arquiteturas em:
 
 ## 🌐 Conecte-se comigo
 - [LinkedIn](https://www.linkedin.com/in/oliveirawagner)
-- [Instagram](https://www.instagram.com/wagner_noego/)
+- [Instagram]((https://www.instagram.com/rebuild_it_br/))
 - [Portal Pessoal](https://wagner.aimentory.com.br)
+- [Rebuild IT](https://rebuildit.com.br)
 
 ---
 
