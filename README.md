@@ -32,7 +32,7 @@ Tive a oportunidade de liderar e transformar arquiteturas em:
 
 ## 🌐 Conecte-se comigo
 - [LinkedIn](https://www.linkedin.com/in/oliveirawagner)
-- [Instagram]((https://www.instagram.com/rebuild_it_br/))
+- [Instagram](https://www.instagram.com/rebuild_it_br/)
 - [Portal Pessoal](https://wagner.aimentory.com.br)
 - [Rebuild IT](https://rebuildit.com.br)
 
